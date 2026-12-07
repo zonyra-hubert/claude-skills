@@ -7,6 +7,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | Skill | What it does |
 |---|---|
 | [`hci-principles`](./hci-principles/SKILL.md) | Applies HCI principles from Norman, Nielsen, Shneiderman, Krug, Cooper and human-AI interaction research when designing, building or reviewing a UI or UX flow. It includes a review checklist, a severity-based report format, accessibility rules and guidance for AI-powered features. |
+| [`clear-writing`](./clear-writing/SKILL.md) | Applies clear-writing principles from Zinsser, Pinker, Williams & Bizup and Strunk & White when drafting, editing or reviewing prose. It includes a large-to-small editing method, a characters-and-actions sentence diagnostic, a checklist and a review format with rewrites. |
 
 ## Using a skill
 
@@ -39,3 +40,15 @@ The skill paraphrases and condenses ideas from:
 - Lucy Suchman, *Plans and Situated Actions*; Paul Dourish, *Where the Action Is*
 - Eric Horvitz, *Principles of Mixed-Initiative User Interfaces* (CHI 1999)
 - Amershi et al., *Guidelines for Human-AI Interaction* (CHI 2019)
+
+## clear-writing: sources
+
+The skill paraphrases and condenses ideas from:
+
+- William Zinsser, *On Writing Well*
+- Steven Pinker, *The Sense of Style*
+- Joseph M. Williams & Joseph Bizup, *Style: Lessons in Clarity and Grace*
+- William Strunk Jr. & E. B. White, *The Elements of Style*
+- George Orwell, *Politics and the English Language* (1946)
+- George D. Gopen & Judith A. Swan, *The Science of Scientific Writing* (1990)
+- Plain Language Action and Information Network, *Federal Plain Language Guidelines*

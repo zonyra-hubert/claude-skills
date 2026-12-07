@@ -8,7 +8,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 
 ### Communication and writing
 - [x] `hci-principles`: Norman, *The Design of Everyday Things*; Krug, *Don't Make Me Think*; Shneiderman, *Designing the User Interface*; Nielsen's heuristics; Amershi et al., *Guidelines for Human-AI Interaction*
-- [ ] `clear-writing`: Zinsser, *On Writing Well*; Pinker, *The Sense of Style*; Williams & Bizup, *Style: Lessons in Clarity and Grace*; Strunk & White, *The Elements of Style*
+- [x] `clear-writing`: Zinsser, *On Writing Well*; Pinker, *The Sense of Style*; Williams & Bizup, *Style: Lessons in Clarity and Grace*; Strunk & White, *The Elements of Style*
 - [ ] `structured-business-communication`: Minto, *The Pyramid Principle*; Heath & Heath, *Made to Stick*
 - [ ] `presentations`: Duarte, *Resonate* and *slide:ology*; Reynolds, *Presentation Zen*; Anderson, *TED Talks*
 - [ ] `ux-writing`: Podmajersky, *Strategic Writing for UX*; Yifrah, *Microcopy*; Redish, *Letting Go of the Words*
