@@ -8,6 +8,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 |---|---|
 | [`hci-principles`](./hci-principles/SKILL.md) | Applies HCI principles from Norman, Nielsen, Shneiderman, Krug, Cooper and human-AI interaction research when designing, building or reviewing a UI or UX flow. It includes a review checklist, a severity-based report format, accessibility rules and guidance for AI-powered features. |
 | [`clear-writing`](./clear-writing/SKILL.md) | Applies clear-writing principles from Zinsser, Pinker, Williams & Bizup and Strunk & White when drafting, editing or reviewing prose. It includes a large-to-small editing method, a characters-and-actions sentence diagnostic, a checklist and a review format with rewrites. |
+| [`structured-business-communication`](./structured-business-communication/SKILL.md) | Applies Minto's Pyramid Principle and the Heaths' *Made to Stick* to business emails, memos, reports and recommendations. It includes an answer-first pyramid-building method, the situation-complication-question introduction, a stickiness pass, a checklist and a review format with a rewritten opening. |
 
 ## Using a skill
 
@@ -52,3 +53,12 @@ The skill paraphrases and condenses ideas from:
 - George Orwell, *Politics and the English Language* (1946)
 - George D. Gopen & Judith A. Swan, *The Science of Scientific Writing* (1990)
 - Plain Language Action and Information Network, *Federal Plain Language Guidelines*
+
+## structured-business-communication: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Barbara Minto, *The Pyramid Principle: Logic in Writing and Thinking*
+- Chip Heath & Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*
+- US Army, *Army Regulation 25-50: Preparing and Managing Correspondence* (bottom line up front)
+- Jean-luc Doumont, *Trees, Maps, and Theorems*
