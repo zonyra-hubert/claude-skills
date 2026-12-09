@@ -9,6 +9,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`hci-principles`](./hci-principles/SKILL.md) | Applies HCI principles from Norman, Nielsen, Shneiderman, Krug, Cooper and human-AI interaction research when designing, building or reviewing a UI or UX flow. It includes a review checklist, a severity-based report format, accessibility rules and guidance for AI-powered features. |
 | [`clear-writing`](./clear-writing/SKILL.md) | Applies clear-writing principles from Zinsser, Pinker, Williams & Bizup and Strunk & White when drafting, editing or reviewing prose. It includes a large-to-small editing method, a characters-and-actions sentence diagnostic, a checklist and a review format with rewrites. |
 | [`structured-business-communication`](./structured-business-communication/SKILL.md) | Applies Minto's Pyramid Principle and the Heaths' *Made to Stick* to business emails, memos, reports and recommendations. It includes an answer-first pyramid-building method, the situation-complication-question introduction, a stickiness pass, a checklist and a review format with a rewritten opening. |
+| [`presentations`](./presentations/SKILL.md) | Applies Duarte's *Resonate* and *slide:ology*, Reynolds' *Presentation Zen* and Anderson's *TED Talks* when planning, designing or reviewing a talk or slide deck. It includes a big-idea and sparkline story method, assertion-evidence slide design, the glance test, a checklist and a storyboard and review format. |
 
 ## Using a skill
 
@@ -62,3 +63,15 @@ The skill paraphrases and condenses ideas from:
 - Chip Heath & Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die*
 - US Army, *Army Regulation 25-50: Preparing and Managing Correspondence* (bottom line up front)
 - Jean-luc Doumont, *Trees, Maps, and Theorems*
+
+## presentations: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Nancy Duarte, *Resonate: Present Visual Stories that Transform Audiences*
+- Nancy Duarte, *slide:ology: The Art and Science of Creating Great Presentations*
+- Garr Reynolds, *Presentation Zen: Simple Ideas on Presentation Design and Delivery*
+- Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking*
+- Michael Alley, *The Craft of Scientific Presentations* (assertion-evidence approach)
+- Richard E. Mayer, *Multimedia Learning*
+- Edward R. Tufte, *The Cognitive Style of PowerPoint*
