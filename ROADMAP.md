@@ -11,7 +11,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `clear-writing`: Zinsser, *On Writing Well*; Pinker, *The Sense of Style*; Williams & Bizup, *Style: Lessons in Clarity and Grace*; Strunk & White, *The Elements of Style*
 - [x] `structured-business-communication`: Minto, *The Pyramid Principle*; Heath & Heath, *Made to Stick*
 - [x] `presentations`: Duarte, *Resonate* and *slide:ology*; Reynolds, *Presentation Zen*; Anderson, *TED Talks*
-- [ ] `ux-writing`: Podmajersky, *Strategic Writing for UX*; Yifrah, *Microcopy*; Redish, *Letting Go of the Words*
+- [x] `ux-writing`: Podmajersky, *Strategic Writing for UX*; Yifrah, *Microcopy*; Redish, *Letting Go of the Words*
 - [ ] `copywriting`: Ogilvy, *Ogilvy on Advertising*; Sugarman, *The Adweek Copywriting Handbook*; Schwartz, *Breakthrough Advertising*
 - [ ] `academic-writing`: Graff & Birkenstein, *They Say / I Say*; Booth et al., *The Craft of Research*
 - [ ] `storytelling`: McKee, *Story*; Vogler, *The Writer's Journey*; Snyder, *Save the Cat!*; King, *On Writing*

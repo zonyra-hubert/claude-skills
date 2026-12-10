@@ -10,6 +10,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`clear-writing`](./clear-writing/SKILL.md) | Applies clear-writing principles from Zinsser, Pinker, Williams & Bizup and Strunk & White when drafting, editing or reviewing prose. It includes a large-to-small editing method, a characters-and-actions sentence diagnostic, a checklist and a review format with rewrites. |
 | [`structured-business-communication`](./structured-business-communication/SKILL.md) | Applies Minto's Pyramid Principle and the Heaths' *Made to Stick* to business emails, memos, reports and recommendations. It includes an answer-first pyramid-building method, the situation-complication-question introduction, a stickiness pass, a checklist and a review format with a rewritten opening. |
 | [`presentations`](./presentations/SKILL.md) | Applies Duarte's *Resonate* and *slide:ology*, Reynolds' *Presentation Zen* and Anderson's *TED Talks* when planning, designing or reviewing a talk or slide deck. It includes a big-idea and sparkline story method, assertion-evidence slide design, the glance test, a checklist and a storyboard and review format. |
+| [`ux-writing`](./ux-writing/SKILL.md) | Applies Podmajersky's *Strategic Writing for UX*, Yifrah's *Microcopy* and Redish's *Letting Go of the Words* when writing or reviewing interface text. It includes a write-the-conversation-first method, voice chart guidance, rules for buttons, forms, errors and empty states, a checklist and a copy table and review format. |
 
 ## Using a skill
 
@@ -75,3 +76,14 @@ The skill paraphrases and condenses ideas from:
 - Michael Alley, *The Craft of Scientific Presentations* (assertion-evidence approach)
 - Richard E. Mayer, *Multimedia Learning*
 - Edward R. Tufte, *The Cognitive Style of PowerPoint*
+
+## ux-writing: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Torrey Podmajersky, *Strategic Writing for UX: Drive Engagement, Conversion, and Retention with Every Word*
+- Kinneret Yifrah, *Microcopy: The Complete Guide*
+- Janice (Ginny) Redish, *Letting Go of the Words: Writing Web Content that Works*
+- Sarah Richards, *Content Design*
+- Michael J. Metts & Andy Welfle, *Writing Is Designing: Words and the User Experience*
+- Kate Moran, *The Four Dimensions of Tone of Voice* (Nielsen Norman Group)
