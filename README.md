@@ -11,6 +11,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`structured-business-communication`](./structured-business-communication/SKILL.md) | Applies Minto's Pyramid Principle and the Heaths' *Made to Stick* to business emails, memos, reports and recommendations. It includes an answer-first pyramid-building method, the situation-complication-question introduction, a stickiness pass, a checklist and a review format with a rewritten opening. |
 | [`presentations`](./presentations/SKILL.md) | Applies Duarte's *Resonate* and *slide:ology*, Reynolds' *Presentation Zen* and Anderson's *TED Talks* when planning, designing or reviewing a talk or slide deck. It includes a big-idea and sparkline story method, assertion-evidence slide design, the glance test, a checklist and a storyboard and review format. |
 | [`ux-writing`](./ux-writing/SKILL.md) | Applies Podmajersky's *Strategic Writing for UX*, Yifrah's *Microcopy* and Redish's *Letting Go of the Words* when writing or reviewing interface text. It includes a write-the-conversation-first method, voice chart guidance, rules for buttons, forms, errors and empty states, a checklist and a copy table and review format. |
+| [`copywriting`](./copywriting/SKILL.md) | Applies Ogilvy's *Ogilvy on Advertising*, Sugarman's *Adweek Copywriting Handbook* and Schwartz's *Breakthrough Advertising* when writing or reviewing persuasive copy. It includes awareness and market-sophistication diagnosis, a headline-first slippery-slide drafting method, objection handling, an honesty checklist and a brief, copy and review format. |
 
 ## Using a skill
 
@@ -87,3 +88,16 @@ The skill paraphrases and condenses ideas from:
 - Sarah Richards, *Content Design*
 - Michael J. Metts & Andy Welfle, *Writing Is Designing: Words and the User Experience*
 - Kate Moran, *The Four Dimensions of Tone of Voice* (Nielsen Norman Group)
+
+## copywriting: sources
+
+The skill paraphrases and condenses ideas from:
+
+- David Ogilvy, *Ogilvy on Advertising*
+- David Ogilvy, *Confessions of an Advertising Man*
+- Joseph Sugarman, *The Adweek Copywriting Handbook*
+- Eugene M. Schwartz, *Breakthrough Advertising*
+- John Caples, *Tested Advertising Methods*
+- Claude C. Hopkins, *Scientific Advertising*
+- Robert B. Cialdini, *Influence: The Psychology of Persuasion*
+- US Federal Trade Commission, *Advertising and Marketing Basics* and *Endorsement Guides*
