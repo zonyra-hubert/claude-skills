@@ -12,6 +12,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`presentations`](./presentations/SKILL.md) | Applies Duarte's *Resonate* and *slide:ology*, Reynolds' *Presentation Zen* and Anderson's *TED Talks* when planning, designing or reviewing a talk or slide deck. It includes a big-idea and sparkline story method, assertion-evidence slide design, the glance test, a checklist and a storyboard and review format. |
 | [`ux-writing`](./ux-writing/SKILL.md) | Applies Podmajersky's *Strategic Writing for UX*, Yifrah's *Microcopy* and Redish's *Letting Go of the Words* when writing or reviewing interface text. It includes a write-the-conversation-first method, voice chart guidance, rules for buttons, forms, errors and empty states, a checklist and a copy table and review format. |
 | [`copywriting`](./copywriting/SKILL.md) | Applies Ogilvy's *Ogilvy on Advertising*, Sugarman's *Adweek Copywriting Handbook* and Schwartz's *Breakthrough Advertising* when writing or reviewing persuasive copy. It includes awareness and market-sophistication diagnosis, a headline-first slippery-slide drafting method, objection handling, an honesty checklist and a brief, copy and review format. |
+| [`academic-writing`](./academic-writing/SKILL.md) | Applies Graff & Birkenstein's *They Say / I Say* and Booth et al.'s *The Craft of Research* when planning, drafting or reviewing essays, papers, theses and proposals. It includes a question-to-problem-to-argument method, the claim-reasons-evidence-warrant model, a naysayer step, a checklist and a planning and review format. |
 
 ## Using a skill
 
@@ -101,3 +102,15 @@ The skill paraphrases and condenses ideas from:
 - Claude C. Hopkins, *Scientific Advertising*
 - Robert B. Cialdini, *Influence: The Psychology of Persuasion*
 - US Federal Trade Commission, *Advertising and Marketing Basics* and *Endorsement Guides*
+
+## academic-writing: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Gerald Graff & Cathy Birkenstein, *They Say / I Say: The Moves That Matter in Academic Writing*
+- Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup & William T. FitzGerald, *The Craft of Research*
+- John M. Swales & Christine B. Feak, *Academic Writing for Graduate Students*
+- John M. Swales, *Genre Analysis: English in Academic and Research Settings*
+- Helen Sword, *Stylish Academic Writing*
+- Paul J. Silvia, *How to Write a Lot*
+- Stephen Toulmin, *The Uses of Argument*

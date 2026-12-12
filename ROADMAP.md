@@ -13,7 +13,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `presentations`: Duarte, *Resonate* and *slide:ology*; Reynolds, *Presentation Zen*; Anderson, *TED Talks*
 - [x] `ux-writing`: Podmajersky, *Strategic Writing for UX*; Yifrah, *Microcopy*; Redish, *Letting Go of the Words*
 - [x] `copywriting`: Ogilvy, *Ogilvy on Advertising*; Sugarman, *The Adweek Copywriting Handbook*; Schwartz, *Breakthrough Advertising*
-- [ ] `academic-writing`: Graff & Birkenstein, *They Say / I Say*; Booth et al., *The Craft of Research*
+- [x] `academic-writing`: Graff & Birkenstein, *They Say / I Say*; Booth et al., *The Craft of Research*
 - [ ] `storytelling`: McKee, *Story*; Vogler, *The Writer's Journey*; Snyder, *Save the Cat!*; King, *On Writing*
 
 ### People and conversations
