@@ -14,7 +14,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `ux-writing`: Podmajersky, *Strategic Writing for UX*; Yifrah, *Microcopy*; Redish, *Letting Go of the Words*
 - [x] `copywriting`: Ogilvy, *Ogilvy on Advertising*; Sugarman, *The Adweek Copywriting Handbook*; Schwartz, *Breakthrough Advertising*
 - [x] `academic-writing`: Graff & Birkenstein, *They Say / I Say*; Booth et al., *The Craft of Research*
-- [ ] `storytelling`: McKee, *Story*; Vogler, *The Writer's Journey*; Snyder, *Save the Cat!*; King, *On Writing*
+- [x] `storytelling`: McKee, *Story*; Vogler, *The Writer's Journey*; Snyder, *Save the Cat!*; King, *On Writing*
 
 ### People and conversations
 - [ ] `negotiation`: Fisher, Ury & Patton, *Getting to Yes*; Voss, *Never Split the Difference*; Malhotra & Bazerman, *Negotiation Genius*

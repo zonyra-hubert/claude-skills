@@ -13,6 +13,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`ux-writing`](./ux-writing/SKILL.md) | Applies Podmajersky's *Strategic Writing for UX*, Yifrah's *Microcopy* and Redish's *Letting Go of the Words* when writing or reviewing interface text. It includes a write-the-conversation-first method, voice chart guidance, rules for buttons, forms, errors and empty states, a checklist and a copy table and review format. |
 | [`copywriting`](./copywriting/SKILL.md) | Applies Ogilvy's *Ogilvy on Advertising*, Sugarman's *Adweek Copywriting Handbook* and Schwartz's *Breakthrough Advertising* when writing or reviewing persuasive copy. It includes awareness and market-sophistication diagnosis, a headline-first slippery-slide drafting method, objection handling, an honesty checklist and a brief, copy and review format. |
 | [`academic-writing`](./academic-writing/SKILL.md) | Applies Graff & Birkenstein's *They Say / I Say* and Booth et al.'s *The Craft of Research* when planning, drafting or reviewing essays, papers, theses and proposals. It includes a question-to-problem-to-argument method, the claim-reasons-evidence-warrant model, a naysayer step, a checklist and a planning and review format. |
+| [`storytelling`](./storytelling/SKILL.md) | Applies McKee's *Story*, Vogler's *The Writer's Journey*, Snyder's *Save the Cat!* and King's *On Writing* when planning, drafting or diagnosing fiction, screenplays and true stories. It includes a logline-to-spine method, scene value-shift and causality tests, a beat sheet scaled to any length, a checklist and an outline and review format. |
 
 ## Using a skill
 
@@ -114,3 +115,19 @@ The skill paraphrases and condenses ideas from:
 - Helen Sword, *Stylish Academic Writing*
 - Paul J. Silvia, *How to Write a Lot*
 - Stephen Toulmin, *The Uses of Argument*
+
+## storytelling: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Robert McKee, *Story: Substance, Structure, Style, and the Principles of Screenwriting*
+- Christopher Vogler, *The Writer's Journey: Mythic Structure for Writers*
+- Blake Snyder, *Save the Cat! The Last Book on Screenwriting You'll Ever Need*
+- Stephen King, *On Writing: A Memoir of the Craft*
+- Joseph Campbell, *The Hero with a Thousand Faces*
+- Aristotle, *Poetics*
+- Lajos Egri, *The Art of Dramatic Writing*
+- John Gardner, *The Art of Fiction*
+- Ursula K. Le Guin, *Steering the Craft* and *The Carrier Bag Theory of Fiction* (1986)
+- Dwight V. Swain, *Techniques of the Selling Writer*
+- François Truffaut, *Hitchcock* (suspense versus surprise)
