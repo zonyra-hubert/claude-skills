@@ -14,6 +14,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`copywriting`](./copywriting/SKILL.md) | Applies Ogilvy's *Ogilvy on Advertising*, Sugarman's *Adweek Copywriting Handbook* and Schwartz's *Breakthrough Advertising* when writing or reviewing persuasive copy. It includes awareness and market-sophistication diagnosis, a headline-first slippery-slide drafting method, objection handling, an honesty checklist and a brief, copy and review format. |
 | [`academic-writing`](./academic-writing/SKILL.md) | Applies Graff & Birkenstein's *They Say / I Say* and Booth et al.'s *The Craft of Research* when planning, drafting or reviewing essays, papers, theses and proposals. It includes a question-to-problem-to-argument method, the claim-reasons-evidence-warrant model, a naysayer step, a checklist and a planning and review format. |
 | [`storytelling`](./storytelling/SKILL.md) | Applies McKee's *Story*, Vogler's *The Writer's Journey*, Snyder's *Save the Cat!* and King's *On Writing* when planning, drafting or diagnosing fiction, screenplays and true stories. It includes a logline-to-spine method, scene value-shift and causality tests, a beat sheet scaled to any length, a checklist and an outline and review format. |
+| [`negotiation`](./negotiation/SKILL.md) | Applies Fisher, Ury & Patton's *Getting to Yes*, Voss's *Never Split the Difference* and Malhotra & Bazerman's *Negotiation Genius* when preparing, drafting, role-playing or reviewing a negotiation. It includes a target, floor and BATNA preparation method, tactical-empathy wording, multi-issue trades, a checklist and a one-page plan and review format. |
 
 ## Using a skill
 
@@ -131,3 +132,16 @@ The skill paraphrases and condenses ideas from:
 - Ursula K. Le Guin, *Steering the Craft* and *The Carrier Bag Theory of Fiction* (1986)
 - Dwight V. Swain, *Techniques of the Selling Writer*
 - François Truffaut, *Hitchcock* (suspense versus surprise)
+
+## negotiation: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Roger Fisher, William Ury & Bruce Patton, *Getting to Yes: Negotiating Agreement Without Giving In*
+- Chris Voss with Tahl Raz, *Never Split the Difference: Negotiating As If Your Life Depended On It*
+- Deepak Malhotra & Max H. Bazerman, *Negotiation Genius*
+- Howard Raiffa, *The Art and Science of Negotiation* (zone of agreement, post-settlement settlements)
+- David A. Lax & James K. Sebenius, *3-D Negotiation*
+- G. Richard Shell, *Bargaining for Advantage*
+- Adam D. Galinsky & Thomas Mussweiler, *First Offers as Anchors* (2001)
+- Yossi Maaravi, Asya Pazy & Yoav Ganzach, *Winning a Battle but Losing the War* (2014)

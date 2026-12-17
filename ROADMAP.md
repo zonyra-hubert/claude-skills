@@ -17,7 +17,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `storytelling`: McKee, *Story*; Vogler, *The Writer's Journey*; Snyder, *Save the Cat!*; King, *On Writing*
 
 ### People and conversations
-- [ ] `negotiation`: Fisher, Ury & Patton, *Getting to Yes*; Voss, *Never Split the Difference*; Malhotra & Bazerman, *Negotiation Genius*
+- [x] `negotiation`: Fisher, Ury & Patton, *Getting to Yes*; Voss, *Never Split the Difference*; Malhotra & Bazerman, *Negotiation Genius*
 - [ ] `difficult-conversations`: Stone, Patton & Heen, *Difficult Conversations*; Patterson et al., *Crucial Conversations*; Rosenberg, *Nonviolent Communication*
 - [ ] `giving-and-receiving-feedback`: Scott, *Radical Candor*; Stone & Heen, *Thanks for the Feedback*
 - [ ] `user-interviews`: Fitzpatrick, *The Mom Test*; Portigal, *Interviewing Users*
