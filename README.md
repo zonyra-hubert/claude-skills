@@ -15,6 +15,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`academic-writing`](./academic-writing/SKILL.md) | Applies Graff & Birkenstein's *They Say / I Say* and Booth et al.'s *The Craft of Research* when planning, drafting or reviewing essays, papers, theses and proposals. It includes a question-to-problem-to-argument method, the claim-reasons-evidence-warrant model, a naysayer step, a checklist and a planning and review format. |
 | [`storytelling`](./storytelling/SKILL.md) | Applies McKee's *Story*, Vogler's *The Writer's Journey*, Snyder's *Save the Cat!* and King's *On Writing* when planning, drafting or diagnosing fiction, screenplays and true stories. It includes a logline-to-spine method, scene value-shift and causality tests, a beat sheet scaled to any length, a checklist and an outline and review format. |
 | [`negotiation`](./negotiation/SKILL.md) | Applies Fisher, Ury & Patton's *Getting to Yes*, Voss's *Never Split the Difference* and Malhotra & Bazerman's *Negotiation Genius* when preparing, drafting, role-playing or reviewing a negotiation. It includes a target, floor and BATNA preparation method, tactical-empathy wording, multi-issue trades, a checklist and a one-page plan and review format. |
+| [`difficult-conversations`](./difficult-conversations/SKILL.md) | Applies Stone, Patton & Heen's *Difficult Conversations*, Patterson et al.'s *Crucial Conversations* and Rosenberg's *Nonviolent Communication* when preparing, scripting, role-playing or reviewing a hard conversation. It includes a three-conversations preparation method, third-story openings, ways to restore safety, observation-feeling-need-request wording, a checklist and a plan and review format. |
 
 ## Using a skill
 
@@ -145,3 +146,14 @@ The skill paraphrases and condenses ideas from:
 - G. Richard Shell, *Bargaining for Advantage*
 - Adam D. Galinsky & Thomas Mussweiler, *First Offers as Anchors* (2001)
 - Yossi Maaravi, Asya Pazy & Yoav Ganzach, *Winning a Battle but Losing the War* (2014)
+
+## difficult-conversations: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Douglas Stone, Bruce Patton & Sheila Heen, *Difficult Conversations: How to Discuss What Matters Most*
+- Kerry Patterson, Joseph Grenny, Ron McMillan & Al Switzler, *Crucial Conversations: Tools for Talking When Stakes Are High*
+- Marshall B. Rosenberg, *Nonviolent Communication: A Language of Life*
+- John M. Gottman & Nan Silver, *The Seven Principles for Making Marriage Work* (soft start-up, flooding, repair)
+- Roger Fisher, William Ury & Bruce Patton, *Getting to Yes* (interests versus positions)
+- Amy C. Edmondson, *The Fearless Organization* (psychological safety)
