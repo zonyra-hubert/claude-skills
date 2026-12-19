@@ -16,6 +16,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`storytelling`](./storytelling/SKILL.md) | Applies McKee's *Story*, Vogler's *The Writer's Journey*, Snyder's *Save the Cat!* and King's *On Writing* when planning, drafting or diagnosing fiction, screenplays and true stories. It includes a logline-to-spine method, scene value-shift and causality tests, a beat sheet scaled to any length, a checklist and an outline and review format. |
 | [`negotiation`](./negotiation/SKILL.md) | Applies Fisher, Ury & Patton's *Getting to Yes*, Voss's *Never Split the Difference* and Malhotra & Bazerman's *Negotiation Genius* when preparing, drafting, role-playing or reviewing a negotiation. It includes a target, floor and BATNA preparation method, tactical-empathy wording, multi-issue trades, a checklist and a one-page plan and review format. |
 | [`difficult-conversations`](./difficult-conversations/SKILL.md) | Applies Stone, Patton & Heen's *Difficult Conversations*, Patterson et al.'s *Crucial Conversations* and Rosenberg's *Nonviolent Communication* when preparing, scripting, role-playing or reviewing a hard conversation. It includes a three-conversations preparation method, third-story openings, ways to restore safety, observation-feeling-need-request wording, a checklist and a plan and review format. |
+| [`giving-and-receiving-feedback`](./giving-and-receiving-feedback/SKILL.md) | Applies Scott's *Radical Candor* and Stone & Heen's *Thanks for the Feedback*, with research from Kluger & DeNisi, Hattie & Timperley and Dweck, when giving, receiving or reviewing feedback. It includes the care-and-challenge quadrants, appreciation-coaching-evaluation sorting, the three feedback triggers, step-by-step methods for both sides, a checklist and a wording and review format. |
 
 ## Using a skill
 
@@ -157,3 +158,16 @@ The skill paraphrases and condenses ideas from:
 - John M. Gottman & Nan Silver, *The Seven Principles for Making Marriage Work* (soft start-up, flooding, repair)
 - Roger Fisher, William Ury & Bruce Patton, *Getting to Yes* (interests versus positions)
 - Amy C. Edmondson, *The Fearless Organization* (psychological safety)
+
+## giving-and-receiving-feedback: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Kim Scott, *Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity*
+- Douglas Stone & Sheila Heen, *Thanks for the Feedback: The Science and Art of Receiving Feedback Well*
+- Avraham N. Kluger & Angelo DeNisi, *The Effects of Feedback Interventions on Performance* (1996)
+- John Hattie & Helen Timperley, *The Power of Feedback* (2007)
+- Carol S. Dweck, *Mindset: The New Psychology of Success*
+- David S. Yeager et al., *Breaking the Cycle of Mistrust: Wise Interventions to Provide Critical Feedback Across the Racial Divide* (2014)
+- Center for Creative Leadership, Situation-Behavior-Impact (SBI) model
+- Marcus Buckingham & Ashley Goodall, *The Feedback Fallacy* (2019)
