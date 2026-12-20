@@ -20,7 +20,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `negotiation`: Fisher, Ury & Patton, *Getting to Yes*; Voss, *Never Split the Difference*; Malhotra & Bazerman, *Negotiation Genius*
 - [x] `difficult-conversations`: Stone, Patton & Heen, *Difficult Conversations*; Patterson et al., *Crucial Conversations*; Rosenberg, *Nonviolent Communication*
 - [x] `giving-and-receiving-feedback`: Scott, *Radical Candor*; Stone & Heen, *Thanks for the Feedback*
-- [ ] `user-interviews`: Fitzpatrick, *The Mom Test*; Portigal, *Interviewing Users*
+- [x] `user-interviews`: Fitzpatrick, *The Mom Test*; Portigal, *Interviewing Users*
 - [ ] `meeting-facilitation`: Kaner, *Facilitator's Guide to Participatory Decision-Making*; Rogelberg, *The Surprising Science of Meetings*
 - [ ] `engineering-management`: Grove, *High Output Management*; Fournier, *The Manager's Path*; Lencioni, *The Five Dysfunctions of a Team*
 - [ ] `job-applications`: Bolles, *What Color Is Your Parachute?*; McDowell, *Cracking the Coding Interview* (resume and behavioural chapters); Dalton, *The 2-Hour Job Search*

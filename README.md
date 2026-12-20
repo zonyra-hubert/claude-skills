@@ -17,6 +17,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`negotiation`](./negotiation/SKILL.md) | Applies Fisher, Ury & Patton's *Getting to Yes*, Voss's *Never Split the Difference* and Malhotra & Bazerman's *Negotiation Genius* when preparing, drafting, role-playing or reviewing a negotiation. It includes a target, floor and BATNA preparation method, tactical-empathy wording, multi-issue trades, a checklist and a one-page plan and review format. |
 | [`difficult-conversations`](./difficult-conversations/SKILL.md) | Applies Stone, Patton & Heen's *Difficult Conversations*, Patterson et al.'s *Crucial Conversations* and Rosenberg's *Nonviolent Communication* when preparing, scripting, role-playing or reviewing a hard conversation. It includes a three-conversations preparation method, third-story openings, ways to restore safety, observation-feeling-need-request wording, a checklist and a plan and review format. |
 | [`giving-and-receiving-feedback`](./giving-and-receiving-feedback/SKILL.md) | Applies Scott's *Radical Candor* and Stone & Heen's *Thanks for the Feedback*, with research from Kluger & DeNisi, Hattie & Timperley and Dweck, when giving, receiving or reviewing feedback. It includes the care-and-challenge quadrants, appreciation-coaching-evaluation sorting, the three feedback triggers, step-by-step methods for both sides, a checklist and a wording and review format. |
+| [`user-interviews`](./user-interviews/SKILL.md) | Applies Fitzpatrick's *The Mom Test* and Portigal's *Interviewing Users*, with additions from Hall, Young, Torres and the jobs-to-be-done switch interview, when planning, scripting, running or analysing user interviews. It includes a decision-first research plan, past-behaviour question rewrites, follow-up patterns, a synthesis method, a checklist and guide, summary and review formats. |
 
 ## Using a skill
 
@@ -171,3 +172,15 @@ The skill paraphrases and condenses ideas from:
 - David S. Yeager et al., *Breaking the Cycle of Mistrust: Wise Interventions to Provide Critical Feedback Across the Racial Divide* (2014)
 - Center for Creative Leadership, Situation-Behavior-Impact (SBI) model
 - Marcus Buckingham & Ashley Goodall, *The Feedback Fallacy* (2019)
+
+## user-interviews: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Rob Fitzpatrick, *The Mom Test: How to Talk to Customers and Learn If Your Business Is a Good Idea When Everyone Is Lying to You*
+- Steve Portigal, *Interviewing Users: How to Uncover Compelling Insights* (2nd edition)
+- Erika Hall, *Just Enough Research*
+- Indi Young, *Practical Empathy: For Collaboration and Creativity in Your Work*
+- Teresa Torres, *Continuous Discovery Habits*
+- Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan, *Competing Against Luck* (jobs to be done)
+- Bob Moesta with Greg Engle, *Demand-Side Sales 101* (the switch interview)
