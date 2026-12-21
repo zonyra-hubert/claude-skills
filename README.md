@@ -18,6 +18,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`difficult-conversations`](./difficult-conversations/SKILL.md) | Applies Stone, Patton & Heen's *Difficult Conversations*, Patterson et al.'s *Crucial Conversations* and Rosenberg's *Nonviolent Communication* when preparing, scripting, role-playing or reviewing a hard conversation. It includes a three-conversations preparation method, third-story openings, ways to restore safety, observation-feeling-need-request wording, a checklist and a plan and review format. |
 | [`giving-and-receiving-feedback`](./giving-and-receiving-feedback/SKILL.md) | Applies Scott's *Radical Candor* and Stone & Heen's *Thanks for the Feedback*, with research from Kluger & DeNisi, Hattie & Timperley and Dweck, when giving, receiving or reviewing feedback. It includes the care-and-challenge quadrants, appreciation-coaching-evaluation sorting, the three feedback triggers, step-by-step methods for both sides, a checklist and a wording and review format. |
 | [`user-interviews`](./user-interviews/SKILL.md) | Applies Fitzpatrick's *The Mom Test* and Portigal's *Interviewing Users*, with additions from Hall, Young, Torres and the jobs-to-be-done switch interview, when planning, scripting, running or analysing user interviews. It includes a decision-first research plan, past-behaviour question rewrites, follow-up patterns, a synthesis method, a checklist and guide, summary and review formats. |
+| [`meeting-facilitation`](./meeting-facilitation/SKILL.md) | Applies Kaner's *Facilitator's Guide to Participatory Decision-Making* and Rogelberg's *The Surprising Science of Meetings*, with additions from Schwarz, Parker, Lencioni and small-group research, when planning, running, rescuing or reviewing a meeting or workshop. It includes a should-we-meet test, question-based agendas, the divergent-groan-convergent diagnosis, an intervention table with wording, a checklist and agenda, run sheet, notes and review formats. |
 
 ## Using a skill
 
@@ -184,3 +185,18 @@ The skill paraphrases and condenses ideas from:
 - Teresa Torres, *Continuous Discovery Habits*
 - Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan, *Competing Against Luck* (jobs to be done)
 - Bob Moesta with Greg Engle, *Demand-Side Sales 101* (the switch interview)
+
+## meeting-facilitation: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Sam Kaner with Lenny Lind, Catherine Toldi, Sarah Fisk & Duane Berger, *Facilitator's Guide to Participatory Decision-Making* (3rd edition)
+- Steven G. Rogelberg, *The Surprising Science of Meetings: How You Can Lead Your Team to Peak Performance*
+- Steven G. Rogelberg, *How to Create the Perfect Meeting Agenda* (Harvard Business Review, 2020)
+- Roger Schwarz, *The Skilled Facilitator* and *Eight Behaviors for Smarter Teams*
+- Priya Parker, *The Art of Gathering: How We Meet and Why It Matters*
+- Patrick Lencioni, *Death by Meeting*
+- Garold Stasser & William Titus, *Pooling of Unshared Information in Group Decision Making* (1985)
+- Michael Diehl & Wolfgang Stroebe, *Productivity Loss in Brainstorming Groups: Toward the Solution of a Riddle* (1987)
+- Gary Klein, *Performing a Project Premortem* (Harvard Business Review, 2007)
+- Amy C. Edmondson, *The Fearless Organization*
