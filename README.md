@@ -19,6 +19,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`giving-and-receiving-feedback`](./giving-and-receiving-feedback/SKILL.md) | Applies Scott's *Radical Candor* and Stone & Heen's *Thanks for the Feedback*, with research from Kluger & DeNisi, Hattie & Timperley and Dweck, when giving, receiving or reviewing feedback. It includes the care-and-challenge quadrants, appreciation-coaching-evaluation sorting, the three feedback triggers, step-by-step methods for both sides, a checklist and a wording and review format. |
 | [`user-interviews`](./user-interviews/SKILL.md) | Applies Fitzpatrick's *The Mom Test* and Portigal's *Interviewing Users*, with additions from Hall, Young, Torres and the jobs-to-be-done switch interview, when planning, scripting, running or analysing user interviews. It includes a decision-first research plan, past-behaviour question rewrites, follow-up patterns, a synthesis method, a checklist and guide, summary and review formats. |
 | [`meeting-facilitation`](./meeting-facilitation/SKILL.md) | Applies Kaner's *Facilitator's Guide to Participatory Decision-Making* and Rogelberg's *The Surprising Science of Meetings*, with additions from Schwarz, Parker, Lencioni and small-group research, when planning, running, rescuing or reviewing a meeting or workshop. It includes a should-we-meet test, question-based agendas, the divergent-groan-convergent diagnosis, an intervention table with wording, a checklist and agenda, run sheet, notes and review formats. |
+| [`engineering-management`](./engineering-management/SKILL.md) | Applies Grove's *High Output Management*, Fournier's *The Manager's Path* and Lencioni's *The Five Dysfunctions of a Team*, with additions from Edmondson, *Accelerate*, *Team Topologies*, Larson and Hogan, when leading or advising an engineering team. It includes leverage and indicator thinking, task-relevant maturity for delegation, a career-ladder guide, a bottom-up team-health diagnosis, a situation table, a checklist and a diagnosis and review format. |
 
 ## Using a skill
 
@@ -200,3 +201,16 @@ The skill paraphrases and condenses ideas from:
 - Michael Diehl & Wolfgang Stroebe, *Productivity Loss in Brainstorming Groups: Toward the Solution of a Riddle* (1987)
 - Gary Klein, *Performing a Project Premortem* (Harvard Business Review, 2007)
 - Amy C. Edmondson, *The Fearless Organization*
+
+## engineering-management: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Andrew S. Grove, *High Output Management*
+- Camille Fournier, *The Manager's Path: A Guide for Tech Leaders Navigating Growth and Change*
+- Patrick Lencioni, *The Five Dysfunctions of a Team: A Leadership Fable*
+- Amy C. Edmondson, *The Fearless Organization* (psychological safety)
+- Nicole Forsgren, Jez Humble & Gene Kim, *Accelerate: The Science of Lean Software and DevOps*
+- Matthew Skelton & Manuel Pais, *Team Topologies*
+- Will Larson, *An Elegant Puzzle: Systems of Engineering Management*
+- Lara Hogan, *Resilient Management*
