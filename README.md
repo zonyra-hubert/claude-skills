@@ -20,6 +20,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`user-interviews`](./user-interviews/SKILL.md) | Applies Fitzpatrick's *The Mom Test* and Portigal's *Interviewing Users*, with additions from Hall, Young, Torres and the jobs-to-be-done switch interview, when planning, scripting, running or analysing user interviews. It includes a decision-first research plan, past-behaviour question rewrites, follow-up patterns, a synthesis method, a checklist and guide, summary and review formats. |
 | [`meeting-facilitation`](./meeting-facilitation/SKILL.md) | Applies Kaner's *Facilitator's Guide to Participatory Decision-Making* and Rogelberg's *The Surprising Science of Meetings*, with additions from Schwarz, Parker, Lencioni and small-group research, when planning, running, rescuing or reviewing a meeting or workshop. It includes a should-we-meet test, question-based agendas, the divergent-groan-convergent diagnosis, an intervention table with wording, a checklist and agenda, run sheet, notes and review formats. |
 | [`engineering-management`](./engineering-management/SKILL.md) | Applies Grove's *High Output Management*, Fournier's *The Manager's Path* and Lencioni's *The Five Dysfunctions of a Team*, with additions from Edmondson, *Accelerate*, *Team Topologies*, Larson and Hogan, when leading or advising an engineering team. It includes leverage and indicator thinking, task-relevant maturity for delegation, a career-ladder guide, a bottom-up team-health diagnosis, a situation table, a checklist and a diagnosis and review format. |
+| [`job-applications`](./job-applications/SKILL.md) | Applies Bolles's *What Color Is Your Parachute?*, McDowell's *Cracking the Coding Interview* (resume and behavioural chapters) and Dalton's *The 2-Hour Job Search*, with Bock's accomplishment formula and STAR, when choosing targets, networking, writing resumes, interviewing or negotiating an offer. It includes a self-inventory, a LAMP target list, short outreach with the 3B7 follow-up, an interview story grid, a checklist and a diagnosis and rewrite format. |
 
 ## Using a skill
 
@@ -214,3 +215,15 @@ The skill paraphrases and condenses ideas from:
 - Matthew Skelton & Manuel Pais, *Team Topologies*
 - Will Larson, *An Elegant Puzzle: Systems of Engineering Management*
 - Lara Hogan, *Resilient Management*
+
+## job-applications: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Richard N. Bolles, *What Color Is Your Parachute? A Practical Manual for Job-Hunters and Career-Changers*
+- Gayle Laakmann McDowell, *Cracking the Coding Interview* (resume and behavioural chapters)
+- Gayle Laakmann McDowell, *The Google Resume*
+- Steve Dalton, *The 2-Hour Job Search: Using Technology to Get the Right Job Faster*
+- Laszlo Bock, *Work Rules!* (the accomplishment formula for resumes)
+- Development Dimensions International, behavioural interviewing (the STAR technique)
+- Roger Fisher, William Ury & Bruce Patton, *Getting to Yes* (for offer negotiation)
