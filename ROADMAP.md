@@ -24,7 +24,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `meeting-facilitation`: Kaner, *Facilitator's Guide to Participatory Decision-Making*; Rogelberg, *The Surprising Science of Meetings*
 - [x] `engineering-management`: Grove, *High Output Management*; Fournier, *The Manager's Path*; Lencioni, *The Five Dysfunctions of a Team*
 - [x] `job-applications`: Bolles, *What Color Is Your Parachute?*; McDowell, *Cracking the Coding Interview* (resume and behavioural chapters); Dalton, *The 2-Hour Job Search*
-- [ ] `sales-conversations`: Rackham, *SPIN Selling*; Dixon & Adamson, *The Challenger Sale*
+- [x] `sales-conversations`: Rackham, *SPIN Selling*; Dixon & Adamson, *The Challenger Sale*
 
 ### Software engineering
 - [ ] `clean-code`: Martin, *Clean Code*; Ousterhout, *A Philosophy of Software Design*; Hunt & Thomas, *The Pragmatic Programmer*
