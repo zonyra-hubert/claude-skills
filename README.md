@@ -22,6 +22,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`engineering-management`](./engineering-management/SKILL.md) | Applies Grove's *High Output Management*, Fournier's *The Manager's Path* and Lencioni's *The Five Dysfunctions of a Team*, with additions from Edmondson, *Accelerate*, *Team Topologies*, Larson and Hogan, when leading or advising an engineering team. It includes leverage and indicator thinking, task-relevant maturity for delegation, a career-ladder guide, a bottom-up team-health diagnosis, a situation table, a checklist and a diagnosis and review format. |
 | [`job-applications`](./job-applications/SKILL.md) | Applies Bolles's *What Color Is Your Parachute?*, McDowell's *Cracking the Coding Interview* (resume and behavioural chapters) and Dalton's *The 2-Hour Job Search*, with Bock's accomplishment formula and STAR, when choosing targets, networking, writing resumes, interviewing or negotiating an offer. It includes a self-inventory, a LAMP target list, short outreach with the 3B7 follow-up, an interview story grid, a checklist and a diagnosis and rewrite format. |
 | [`sales-conversations`](./sales-conversations/SKILL.md) | Applies Rackham's *SPIN Selling* and Dixon & Adamson's *The Challenger Sale*, with additions from *The Challenger Customer*, *The JOLT Effect*, *Gap Selling* and MEDDIC, when planning, running or reviewing sales calls and B2B deals. It includes a situation-problem-implication-need-payoff question ladder, commercial-insight teaching, advances versus continuations, a checklist and a call plan and review format. |
+| [`clean-code`](./clean-code/SKILL.md) | Applies Martin's *Clean Code*, Ousterhout's *A Philosophy of Software Design* and Hunt & Thomas's *The Pragmatic Programmer*, with additions from McConnell, Kernighan & Pike and Beck, when writing, reviewing or restructuring code. It covers complexity symptoms, deep modules and information hiding, DRY and orthogonality, naming, functions, comments and errors (noting where the books disagree), a checklist and a severity-based review format. |
 
 ## Using a skill
 
@@ -240,3 +241,15 @@ The skill paraphrases and condenses ideas from:
 - Matthew Dixon & Ted McKenna, *The JOLT Effect: How High Performers Overcome Customer Indecision*
 - Keenan, *Gap Selling: Getting the Customer to Yes*
 - Dick Dunkel & Jack Napoli, MEDDIC qualification framework
+
+## clean-code: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Robert C. Martin, *Clean Code: A Handbook of Agile Software Craftsmanship*
+- John Ousterhout, *A Philosophy of Software Design* (2nd edition)
+- David Thomas & Andrew Hunt, *The Pragmatic Programmer: Your Journey to Mastery* (20th anniversary edition)
+- Steve McConnell, *Code Complete* (2nd edition)
+- Brian W. Kernighan & Rob Pike, *The Practice of Programming*
+- Kent Beck, *Extreme Programming Explained* (the rules of simple design)
+- John Ousterhout & Robert C. Martin, *A Philosophy of Software Design vs Clean Code* (public discussion)

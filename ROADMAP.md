@@ -27,7 +27,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `sales-conversations`: Rackham, *SPIN Selling*; Dixon & Adamson, *The Challenger Sale*
 
 ### Software engineering
-- [ ] `clean-code`: Martin, *Clean Code*; Ousterhout, *A Philosophy of Software Design*; Hunt & Thomas, *The Pragmatic Programmer*
+- [x] `clean-code`: Martin, *Clean Code*; Ousterhout, *A Philosophy of Software Design*; Hunt & Thomas, *The Pragmatic Programmer*
 - [ ] `refactoring`: Fowler, *Refactoring*; Feathers, *Working Effectively with Legacy Code*
 - [ ] `testing-strategy`: Beck, *Test-Driven Development: By Example*; Khorikov, *Unit Testing Principles, Practices, and Patterns*; Meszaros, *xUnit Test Patterns*
 - [ ] `debugging`: Agans, *Debugging: The 9 Indispensable Rules*; Zeller, *Why Programs Fail*
