@@ -23,6 +23,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`job-applications`](./job-applications/SKILL.md) | Applies Bolles's *What Color Is Your Parachute?*, McDowell's *Cracking the Coding Interview* (resume and behavioural chapters) and Dalton's *The 2-Hour Job Search*, with Bock's accomplishment formula and STAR, when choosing targets, networking, writing resumes, interviewing or negotiating an offer. It includes a self-inventory, a LAMP target list, short outreach with the 3B7 follow-up, an interview story grid, a checklist and a diagnosis and rewrite format. |
 | [`sales-conversations`](./sales-conversations/SKILL.md) | Applies Rackham's *SPIN Selling* and Dixon & Adamson's *The Challenger Sale*, with additions from *The Challenger Customer*, *The JOLT Effect*, *Gap Selling* and MEDDIC, when planning, running or reviewing sales calls and B2B deals. It includes a situation-problem-implication-need-payoff question ladder, commercial-insight teaching, advances versus continuations, a checklist and a call plan and review format. |
 | [`clean-code`](./clean-code/SKILL.md) | Applies Martin's *Clean Code*, Ousterhout's *A Philosophy of Software Design* and Hunt & Thomas's *The Pragmatic Programmer*, with additions from McConnell, Kernighan & Pike and Beck, when writing, reviewing or restructuring code. It covers complexity symptoms, deep modules and information hiding, DRY and orthogonality, naming, functions, comments and errors (noting where the books disagree), a checklist and a severity-based review format. |
+| [`refactoring`](./refactoring/SKILL.md) | Applies Fowler's *Refactoring* and Feathers' *Working Effectively with Legacy Code*, with additions from Kerievsky, Beck's *Tidy First?*, the Mikado Method and the strangler fig pattern, when restructuring existing code or changing untested legacy code. It includes a smell-to-refactoring table, the two-hats rule, the legacy code change algorithm with characterization tests and seams, a checklist and a plan and review format. |
 
 ## Using a skill
 
@@ -253,3 +254,14 @@ The skill paraphrases and condenses ideas from:
 - Brian W. Kernighan & Rob Pike, *The Practice of Programming*
 - Kent Beck, *Extreme Programming Explained* (the rules of simple design)
 - John Ousterhout & Robert C. Martin, *A Philosophy of Software Design vs Clean Code* (public discussion)
+
+## refactoring: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Martin Fowler (with Kent Beck), *Refactoring: Improving the Design of Existing Code* (2nd edition)
+- Michael C. Feathers, *Working Effectively with Legacy Code*
+- Joshua Kerievsky, *Refactoring to Patterns*
+- Kent Beck, *Tidy First? A Personal Exercise in Empirical Software Design*
+- Ola Ellnestam & Daniel Brolund, *The Mikado Method*
+- Martin Fowler, *StranglerFigApplication* and *BranchByAbstraction* (martinfowler.com articles)

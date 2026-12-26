@@ -28,7 +28,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 
 ### Software engineering
 - [x] `clean-code`: Martin, *Clean Code*; Ousterhout, *A Philosophy of Software Design*; Hunt & Thomas, *The Pragmatic Programmer*
-- [ ] `refactoring`: Fowler, *Refactoring*; Feathers, *Working Effectively with Legacy Code*
+- [x] `refactoring`: Fowler, *Refactoring*; Feathers, *Working Effectively with Legacy Code*
 - [ ] `testing-strategy`: Beck, *Test-Driven Development: By Example*; Khorikov, *Unit Testing Principles, Practices, and Patterns*; Meszaros, *xUnit Test Patterns*
 - [ ] `debugging`: Agans, *Debugging: The 9 Indispensable Rules*; Zeller, *Why Programs Fail*
 - [ ] `api-design`: Lauret, *The Design of Web APIs*; Bloch, *How to Design a Good API and Why It Matters*; Google API Design Guide
