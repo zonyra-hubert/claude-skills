@@ -24,6 +24,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`sales-conversations`](./sales-conversations/SKILL.md) | Applies Rackham's *SPIN Selling* and Dixon & Adamson's *The Challenger Sale*, with additions from *The Challenger Customer*, *The JOLT Effect*, *Gap Selling* and MEDDIC, when planning, running or reviewing sales calls and B2B deals. It includes a situation-problem-implication-need-payoff question ladder, commercial-insight teaching, advances versus continuations, a checklist and a call plan and review format. |
 | [`clean-code`](./clean-code/SKILL.md) | Applies Martin's *Clean Code*, Ousterhout's *A Philosophy of Software Design* and Hunt & Thomas's *The Pragmatic Programmer*, with additions from McConnell, Kernighan & Pike and Beck, when writing, reviewing or restructuring code. It covers complexity symptoms, deep modules and information hiding, DRY and orthogonality, naming, functions, comments and errors (noting where the books disagree), a checklist and a severity-based review format. |
 | [`refactoring`](./refactoring/SKILL.md) | Applies Fowler's *Refactoring* and Feathers' *Working Effectively with Legacy Code*, with additions from Kerievsky, Beck's *Tidy First?*, the Mikado Method and the strangler fig pattern, when restructuring existing code or changing untested legacy code. It includes a smell-to-refactoring table, the two-hats rule, the legacy code change algorithm with characterization tests and seams, a checklist and a plan and review format. |
+| [`testing-strategy`](./testing-strategy/SKILL.md) | Applies Beck's *Test-Driven Development: By Example*, Khorikov's *Unit Testing Principles, Practices, and Patterns* and Meszaros' *xUnit Test Patterns*, with additions from Freeman & Pryce, Cohn's test pyramid, *Software Engineering at Google* and Fowler, when writing, reviewing or planning tests. It covers the red-green-refactor cycle, the four properties of a good test, what to test at which level, when to mock, a test-smell table, a checklist and a writing and review format. |
 
 ## Using a skill
 
@@ -265,3 +266,15 @@ The skill paraphrases and condenses ideas from:
 - Kent Beck, *Tidy First? A Personal Exercise in Empirical Software Design*
 - Ola Ellnestam & Daniel Brolund, *The Mikado Method*
 - Martin Fowler, *StranglerFigApplication* and *BranchByAbstraction* (martinfowler.com articles)
+
+## testing-strategy: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Kent Beck, *Test-Driven Development: By Example*
+- Vladimir Khorikov, *Unit Testing Principles, Practices, and Patterns*
+- Gerard Meszaros, *xUnit Test Patterns: Refactoring Test Code*
+- Steve Freeman & Nat Pryce, *Growing Object-Oriented Software, Guided by Tests*
+- Mike Cohn, *Succeeding with Agile: Software Development Using Scrum* (the test pyramid)
+- Titus Winters, Tom Manshreck & Hyrum Wright, *Software Engineering at Google* (testing chapters)
+- Martin Fowler, *Mocks Aren't Stubs* (martinfowler.com article)
