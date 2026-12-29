@@ -31,7 +31,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `refactoring`: Fowler, *Refactoring*; Feathers, *Working Effectively with Legacy Code*
 - [x] `testing-strategy`: Beck, *Test-Driven Development: By Example*; Khorikov, *Unit Testing Principles, Practices, and Patterns*; Meszaros, *xUnit Test Patterns*
 - [x] `debugging`: Agans, *Debugging: The 9 Indispensable Rules*; Zeller, *Why Programs Fail*
-- [ ] `api-design`: Lauret, *The Design of Web APIs*; Bloch, *How to Design a Good API and Why It Matters*; Google API Design Guide
+- [x] `api-design`: Lauret, *The Design of Web APIs*; Bloch, *How to Design a Good API and Why It Matters*; Google API Design Guide
 - [ ] `system-design`: Kleppmann, *Designing Data-Intensive Applications*; Evans, *Domain-Driven Design*; Bass et al., *Software Architecture in Practice*
 - [ ] `security-review`: Shostack, *Threat Modeling*; Anderson, *Security Engineering*; OWASP Top 10 and ASVS
 - [ ] `web-accessibility`: Horton & Quesenbery, *A Web for Everyone*; WCAG 2.2; Pickering, *Inclusive Components*

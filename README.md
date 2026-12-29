@@ -26,6 +26,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`refactoring`](./refactoring/SKILL.md) | Applies Fowler's *Refactoring* and Feathers' *Working Effectively with Legacy Code*, with additions from Kerievsky, Beck's *Tidy First?*, the Mikado Method and the strangler fig pattern, when restructuring existing code or changing untested legacy code. It includes a smell-to-refactoring table, the two-hats rule, the legacy code change algorithm with characterization tests and seams, a checklist and a plan and review format. |
 | [`testing-strategy`](./testing-strategy/SKILL.md) | Applies Beck's *Test-Driven Development: By Example*, Khorikov's *Unit Testing Principles, Practices, and Patterns* and Meszaros' *xUnit Test Patterns*, with additions from Freeman & Pryce, Cohn's test pyramid, *Software Engineering at Google* and Fowler, when writing, reviewing or planning tests. It covers the red-green-refactor cycle, the four properties of a good test, what to test at which level, when to mock, a test-smell table, a checklist and a writing and review format. |
 | [`debugging`](./debugging/SKILL.md) | Applies Agans' *Debugging: The 9 Indispensable Rules* and Zeller's *Why Programs Fail*, with additions from Spinellis, *The Pragmatic Programmer*, Regehr's test-case reduction and Gregg's USE method, when finding and fixing bugs, crashes, flaky tests or incidents. It includes the nine rules, the defect-infection-failure chain, the TRAFFIC steps and hypothesis log, bisection and input reduction, a symptom-to-first-move table, a checklist and an investigation and root-cause report format. |
+| [`api-design`](./api-design/SKILL.md) | Applies Lauret's *The Design of Web APIs*, Bloch's *How to Design a Good API and Why It Matters* and the Google API Design Guide, with additions from Geewax's *API Design Patterns*, RFC 9110, RFC 9457 and Hyrum's Law, when designing or reviewing web and library APIs. It includes a consumer-goals method, resource-oriented standard methods, error, pagination and idempotency rules, a compatibility and versioning guide, a checklist and a design and review format. |
 
 ## Using a skill
 
@@ -291,3 +292,15 @@ The skill paraphrases and condenses ideas from:
 - David Thomas & Andrew Hunt, *The Pragmatic Programmer* (debugging chapter, rubber ducking)
 - John Regehr et al., *Test-Case Reduction for C Compiler Bugs* (PLDI 2012)
 - Brendan Gregg, *Systems Performance* (the USE method)
+
+## api-design: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Arnaud Lauret, *The Design of Web APIs* (2nd edition)
+- Joshua Bloch, *How to Design a Good API and Why It Matters* (OOPSLA 2006 companion talk and paper)
+- Google, *API Design Guide* and the API Improvement Proposals (AIPs)
+- JJ Geewax, *API Design Patterns*
+- IETF, *RFC 9110: HTTP Semantics*
+- IETF, *RFC 9457: Problem Details for HTTP APIs*
+- Hyrum Wright, Hyrum's Law (as described in *Software Engineering at Google*)
