@@ -27,6 +27,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`testing-strategy`](./testing-strategy/SKILL.md) | Applies Beck's *Test-Driven Development: By Example*, Khorikov's *Unit Testing Principles, Practices, and Patterns* and Meszaros' *xUnit Test Patterns*, with additions from Freeman & Pryce, Cohn's test pyramid, *Software Engineering at Google* and Fowler, when writing, reviewing or planning tests. It covers the red-green-refactor cycle, the four properties of a good test, what to test at which level, when to mock, a test-smell table, a checklist and a writing and review format. |
 | [`debugging`](./debugging/SKILL.md) | Applies Agans' *Debugging: The 9 Indispensable Rules* and Zeller's *Why Programs Fail*, with additions from Spinellis, *The Pragmatic Programmer*, Regehr's test-case reduction and Gregg's USE method, when finding and fixing bugs, crashes, flaky tests or incidents. It includes the nine rules, the defect-infection-failure chain, the TRAFFIC steps and hypothesis log, bisection and input reduction, a symptom-to-first-move table, a checklist and an investigation and root-cause report format. |
 | [`api-design`](./api-design/SKILL.md) | Applies Lauret's *The Design of Web APIs*, Bloch's *How to Design a Good API and Why It Matters* and the Google API Design Guide, with additions from Geewax's *API Design Patterns*, RFC 9110, RFC 9457 and Hyrum's Law, when designing or reviewing web and library APIs. It includes a consumer-goals method, resource-oriented standard methods, error, pagination and idempotency rules, a compatibility and versioning guide, a checklist and a design and review format. |
+| [`system-design`](./system-design/SKILL.md) | Applies Kleppmann's *Designing Data-Intensive Applications*, Evans' *Domain-Driven Design* and Bass, Clements & Kazman's *Software Architecture in Practice*, with additions from Khononov, Richards & Ford, Nygard's *Release It!* and ADRs, Google SRE and Conway's law, when designing or reviewing a system's architecture. It includes quality-attribute scenarios, bounded contexts and context maps, data-store, replication, partitioning and consistency choices, a style trade-off table, resilience tactics, a checklist and a design and review format. |
 
 ## Using a skill
 
@@ -304,3 +305,16 @@ The skill paraphrases and condenses ideas from:
 - IETF, *RFC 9110: HTTP Semantics*
 - IETF, *RFC 9457: Problem Details for HTTP APIs*
 - Hyrum Wright, Hyrum's Law (as described in *Software Engineering at Google*)
+
+## system-design: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Martin Kleppmann (and Chris Riccomini, 2nd edition), *Designing Data-Intensive Applications*
+- Eric Evans, *Domain-Driven Design: Tackling Complexity in the Heart of Software*
+- Len Bass, Paul Clements & Rick Kazman, *Software Architecture in Practice* (4th edition)
+- Vlad Khononov, *Learning Domain-Driven Design*
+- Mark Richards & Neal Ford, *Fundamentals of Software Architecture*
+- Michael T. Nygard, *Release It!* (2nd edition) and *Documenting Architecture Decisions* (blog post)
+- Betsy Beyer et al. (eds.), *Site Reliability Engineering: How Google Runs Production Systems*
+- Melvin Conway, *How Do Committees Invent?* (1968)
