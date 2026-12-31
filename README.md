@@ -28,6 +28,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`debugging`](./debugging/SKILL.md) | Applies Agans' *Debugging: The 9 Indispensable Rules* and Zeller's *Why Programs Fail*, with additions from Spinellis, *The Pragmatic Programmer*, Regehr's test-case reduction and Gregg's USE method, when finding and fixing bugs, crashes, flaky tests or incidents. It includes the nine rules, the defect-infection-failure chain, the TRAFFIC steps and hypothesis log, bisection and input reduction, a symptom-to-first-move table, a checklist and an investigation and root-cause report format. |
 | [`api-design`](./api-design/SKILL.md) | Applies Lauret's *The Design of Web APIs*, Bloch's *How to Design a Good API and Why It Matters* and the Google API Design Guide, with additions from Geewax's *API Design Patterns*, RFC 9110, RFC 9457 and Hyrum's Law, when designing or reviewing web and library APIs. It includes a consumer-goals method, resource-oriented standard methods, error, pagination and idempotency rules, a compatibility and versioning guide, a checklist and a design and review format. |
 | [`system-design`](./system-design/SKILL.md) | Applies Kleppmann's *Designing Data-Intensive Applications*, Evans' *Domain-Driven Design* and Bass, Clements & Kazman's *Software Architecture in Practice*, with additions from Khononov, Richards & Ford, Nygard's *Release It!* and ADRs, Google SRE and Conway's law, when designing or reviewing a system's architecture. It includes quality-attribute scenarios, bounded contexts and context maps, data-store, replication, partitioning and consistency choices, a style trade-off table, resilience tactics, a checklist and a design and review format. |
+| [`security-review`](./security-review/SKILL.md) | Applies Shostack's *Threat Modeling*, Anderson's *Security Engineering* and the OWASP Top 10 (2025) and ASVS 5.0, with additions from Saltzer & Schroeder, the OWASP Cheat Sheets, the CWE Top 25 and the OWASP Top 10 for LLM Applications, when threat modelling, reviewing or auditing software. It includes data flow diagrams with trust boundaries, STRIDE per element, the policy-mechanism-assurance-incentive lens, a Top 10 coverage walk, ASVS level selection, a checklist and a threat model and severity-based review format. |
 
 ## Using a skill
 
@@ -318,3 +319,16 @@ The skill paraphrases and condenses ideas from:
 - Michael T. Nygard, *Release It!* (2nd edition) and *Documenting Architecture Decisions* (blog post)
 - Betsy Beyer et al. (eds.), *Site Reliability Engineering: How Google Runs Production Systems*
 - Melvin Conway, *How Do Committees Invent?* (1968)
+
+## security-review: sources
+
+The skill paraphrases and condenses ideas from:
+
+- Adam Shostack, *Threat Modeling: Designing for Security*
+- Ross Anderson, *Security Engineering: A Guide to Building Dependable Distributed Systems* (3rd edition)
+- OWASP Foundation, *OWASP Top 10* (2025 edition)
+- OWASP Foundation, *Application Security Verification Standard* (ASVS 5.0)
+- Jerome Saltzer & Michael Schroeder, *The Protection of Information in Computer Systems* (1975)
+- OWASP Foundation, *OWASP Cheat Sheet Series*
+- MITRE, *CWE Top 25 Most Dangerous Software Weaknesses*
+- OWASP Foundation, *OWASP Top 10 for LLM Applications*
