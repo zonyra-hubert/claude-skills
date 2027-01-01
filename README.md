@@ -29,6 +29,7 @@ Custom [Claude](https://claude.ai) skills I've built. A skill is a folder of ins
 | [`api-design`](./api-design/SKILL.md) | Applies Lauret's *The Design of Web APIs*, Bloch's *How to Design a Good API and Why It Matters* and the Google API Design Guide, with additions from Geewax's *API Design Patterns*, RFC 9110, RFC 9457 and Hyrum's Law, when designing or reviewing web and library APIs. It includes a consumer-goals method, resource-oriented standard methods, error, pagination and idempotency rules, a compatibility and versioning guide, a checklist and a design and review format. |
 | [`system-design`](./system-design/SKILL.md) | Applies Kleppmann's *Designing Data-Intensive Applications*, Evans' *Domain-Driven Design* and Bass, Clements & Kazman's *Software Architecture in Practice*, with additions from Khononov, Richards & Ford, Nygard's *Release It!* and ADRs, Google SRE and Conway's law, when designing or reviewing a system's architecture. It includes quality-attribute scenarios, bounded contexts and context maps, data-store, replication, partitioning and consistency choices, a style trade-off table, resilience tactics, a checklist and a design and review format. |
 | [`security-review`](./security-review/SKILL.md) | Applies Shostack's *Threat Modeling*, Anderson's *Security Engineering* and the OWASP Top 10 (2025) and ASVS 5.0, with additions from Saltzer & Schroeder, the OWASP Cheat Sheets, the CWE Top 25 and the OWASP Top 10 for LLM Applications, when threat modelling, reviewing or auditing software. It includes data flow diagrams with trust boundaries, STRIDE per element, the policy-mechanism-assurance-incentive lens, a Top 10 coverage walk, ASVS level selection, a checklist and a threat model and severity-based review format. |
+| [`web-accessibility`](./web-accessibility/SKILL.md) | Applies WCAG 2.2, Horton & Quesenbery's *A Web for Everyone* and Pickering's *Inclusive Components*, with additions from the WAI-ARIA Authoring Practices Guide and the Inclusive Design Principles, when designing, building, testing or auditing web pages and components. It includes semantic structure and ARIA rules, inclusive component patterns, the criteria new in WCAG 2.2, a keyboard, screen reader and zoom testing pass, a checklist and a severity-based audit format. |
 
 ## Using a skill
 
@@ -332,3 +333,14 @@ The skill paraphrases and condenses ideas from:
 - OWASP Foundation, *OWASP Cheat Sheet Series*
 - MITRE, *CWE Top 25 Most Dangerous Software Weaknesses*
 - OWASP Foundation, *OWASP Top 10 for LLM Applications*
+
+## web-accessibility: sources
+
+The skill paraphrases and condenses ideas from:
+
+- W3C, *Web Content Accessibility Guidelines (WCAG) 2.2* and *Understanding WCAG 2.2*
+- Sarah Horton & Whitney Quesenbery, *A Web for Everyone: Designing Accessible User Experiences*
+- Heydon Pickering, *Inclusive Components*
+- Heydon Pickering, *Inclusive Design Patterns*
+- W3C, *WAI-ARIA Authoring Practices Guide* (APG)
+- Henny Swan, Ian Pouncey, Heydon Pickering & Léonie Watson, *Inclusive Design Principles*

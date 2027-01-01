@@ -34,7 +34,7 @@ The daily build takes the **first unchecked** item, creates `<skill-name>/SKILL.
 - [x] `api-design`: Lauret, *The Design of Web APIs*; Bloch, *How to Design a Good API and Why It Matters*; Google API Design Guide
 - [x] `system-design`: Kleppmann, *Designing Data-Intensive Applications*; Evans, *Domain-Driven Design*; Bass et al., *Software Architecture in Practice*
 - [x] `security-review`: Shostack, *Threat Modeling*; Anderson, *Security Engineering*; OWASP Top 10 and ASVS
-- [ ] `web-accessibility`: Horton & Quesenbery, *A Web for Everyone*; WCAG 2.2; Pickering, *Inclusive Components*
+- [x] `web-accessibility`: Horton & Quesenbery, *A Web for Everyone*; WCAG 2.2; Pickering, *Inclusive Components*
 - [ ] `visual-design`: Williams, *The Non-Designer's Design Book*; Wathan & Schoger, *Refactoring UI*; Lupton, *Thinking with Type*
 
 ### Thinking and deciding
